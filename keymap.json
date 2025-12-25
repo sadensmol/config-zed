@@ -1,0 +1,78 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "bindings": {
+      "cmd-shift-w": "pane::CloseAllItems",
+      "cmd-0": "git_panel::ToggleFocus",
+      "cmd-shift-o": "file_finder::Toggle",
+    },
+  },
+  {
+    "context": "Global",
+    "bindings": {
+      "cmd-0": "git_panel::ToggleFocus",
+      "f5": "task::Rerun",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      // "shift shift": "file_finder::Toggle"
+      "alt-r": "projects::OpenRecent",
+      "ctrl-r": ["task::Rerun", { "reevaluate_context": true }],
+      "cmd-shift-o": "file_finder::Toggle",
+      // "alt-f12": "workspace::ToggleBottomDock",
+      "alt-f11": "diagnostics::Deploy",
+      "alt-f12": "terminal_panel::Toggle",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "cmd-d": "editor::DuplicateLineDown",
+      "alt-shift-up": "editor::MoveLineUp",
+      "alt-shift-down": "editor::MoveLineDown",
+      "ctrl-shift-up": "editor::AddSelectionAbove",
+      "ctrl-shift-down": "editor::AddSelectionBelow",
+      "alt-f12": "terminal_panel::Toggle",
+      "cmd-0": "git_panel::ToggleFocus",
+      "cmd-l": "go_to_line::Toggle",
+      "shift-delete": "editor::DeleteLine",
+      "ctrl-right": "editor::MoveToNextSubwordEnd",
+      "ctrl-left": "editor::MoveToPreviousSubwordStart",
+      "ctrl-shift-right": "editor::SelectToNextSubwordEnd",
+      "ctrl-shift-left": "editor::SelectToPreviousSubwordStart",
+      "ctrl-g": "editor::SelectNext",
+      "ctrl-shift-g": "editor::UndoSelection",
+    },
+  },
+  {
+    "context": "Workspace && !Terminal",
+    "bindings": {
+      "f5": "task::Rerun",
+    },
+  },
+  {
+    "context": "GitPanel && ChangesList",
+    "bindings": {
+      "cmd-0": "git_panel::ToggleFocus",
+    },
+  },
+
+  {
+    "context": "Pane",
+    "use_key_equivalents": true,
+    "bindings": {
+      // "ctrl-": "pane::ActivatePreviousItem",
+      // "cmd-[": "pane::ActivateNextItem",
+      // "cmd-k w": ["pane::CloseAllItems", { "close_pinned": false }],
+      "cmd-shift-w": "workspace::CloseAllItemsAndPanes",
+    },
+  },
+]
